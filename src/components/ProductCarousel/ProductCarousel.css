@@ -1,0 +1,35 @@
+.carousel.carousel-slider .control-arrow {
+  background: #777;
+  opacity: 0.3;
+}
+
+.carousel.carousel-slider .control-arrow:hover {
+  background: darkorange;
+  opacity: 0.75;
+}
+.carousel-link,
+.carousel-link:visited,
+.carousel-link:hover,
+.carousel-link:active {
+  display: block;
+  position: relative;
+  text-decoration: none;
+  color: black;
+}
+
+.carousel-link::after {
+  content: "";
+  position: absolute;
+  inset: -20px;
+}
+
+.product-carousel-wrapper {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  overflow: visible;
+}
+
+.product-carousel-wrapper li {
+  overflow: visible;
+}

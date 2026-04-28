@@ -1,0 +1,13 @@
+#root {
+  margin: 0 auto;
+  color: #0f0c09;
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  width: 100%;
+  min-height: calc(100vh - 104px);
+}

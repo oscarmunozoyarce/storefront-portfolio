@@ -1,0 +1,59 @@
+.separator {
+  position: relative;
+  background: linear-gradient(90deg, #ff8a3d, #ff4d4d, #ff8a3d, #ff4d4d);
+  height: 60px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  user-select: none;
+}
+
+.separator::before,
+.separator::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 70px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.separator::before {
+  left: 0;
+  background: linear-gradient(to right, #ff8a3d 0%, transparent 100%);
+}
+
+.separator::after {
+  right: 0;
+  background: linear-gradient(to left, #ff4d4d 0%, transparent 100%);
+}
+
+.separator-track {
+  display: flex;
+  width: max-content;
+  animation: scroll linear infinite;
+}
+
+.separator-group {
+  display: flex;
+}
+
+.separator-text {
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  padding-right: 80px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
